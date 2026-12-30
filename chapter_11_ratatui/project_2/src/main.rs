@@ -1,16 +1,17 @@
 // FILE: src/main.rs
 
-use crossterm::ExecutableCommand;
-// ─── Crate Imports ────────────────────────────────────────────────────
-use crossterm::event::{self, Event, KeyCode, KeyEventKind};
-use crossterm::terminal::{enable_raw_mode, EnterAlternateScreen};
-
-use ratatui::prelude::*;
-// use ratatui::widgets::Paragraph;
-
-use color_eyre::eyre::Result;
 // ─── Standard Library ─────────────────────────────────────────────────
 use std::io::stdout;
+
+// use ratatui::widgets::Paragraph;
+use color_eyre::eyre::Result;
+// ─── Crate Imports ────────────────────────────────────────────────────
+use crossterm::event::{self, Event, KeyCode, KeyEventKind};
+use crossterm::{
+    ExecutableCommand,
+    terminal::{EnterAlternateScreen, enable_raw_mode},
+};
+use ratatui::prelude::*;
 // ─── Local Modules ────────────────────────────────────────────────────
 mod app;
 use app::state::AppState;
